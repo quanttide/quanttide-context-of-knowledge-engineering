@@ -1,8 +1,8 @@
-# 知识库体裁（Knowledge Base Genre）
+# 知识体裁（Knowledge Genre）
 
 ## 定义
 
-知识库体裁是知识结构（Domain → Ontology → Instance）在特定场景下的呈现形态。
+知识体裁是知识结构（Domain → Ontology → Instance）在特定场景下的呈现形态。
 它定义了知识的**组织形式、结构化程度和使用契约**。
 
 ## 三要素
